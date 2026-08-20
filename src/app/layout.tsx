@@ -6,8 +6,8 @@ import { AuthProvider } from "@/contexts/AuthContext";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "Classipaws - Dog vs Cat AI Classifier",
-  description: "Upload an image and instantly determine whether it contains a dog or a cat using an AI/Machine Learning image classification model.",
+  title: "Classipaws",
+  description: "Classipaws is an AI-powered platform that helps you identify whether an image contains a dog or a cat. Upload any image and let our advanced AI instantly determine if you're looking at a canine companion or a feline friend. Fast, accurate, and completely free.",
 };
 
 export default function RootLayout({

@@ -1,15 +1,21 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #f97316; /* Orange 500 */
-  --color-primary-hover: #ea580c; /* Orange 600 */
-  --color-primary-light: #ffedd5; /* Orange 100 */
-  
-  --color-background: #f8fafc; /* Slate 50 */
-  --color-foreground: #0f172a; /* Slate 900 */
-  
+  --color-primary: #f97316;
+  /* Orange 500 */
+  --color-primary-hover: #ea580c;
+  /* Orange 600 */
+  --color-primary-light: #ffedd5;
+  /* Orange 100 */
+
+  --color-background: #f8fafc;
+  /* Slate 50 */
+  --color-foreground: #0f172a;
+  /* Slate 900 */
+
   --color-surface: #ffffff;
-  --color-surface-hover: #f1f5f9; /* Slate 100 */
+  --color-surface-hover: #f1f5f9;
+  /* Slate 100 */
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
